@@ -32,13 +32,13 @@ The image is rendered live, so it follows the central bank's publications on npm
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-31 by Banque de la République d'Haïti — 3 rates. Updated 2026-12-31.</summary>
+<summary>Table as text: published 2027-01-01 by Banque de la République d'Haïti — 3 rates. Updated 2027-01-01.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| USD | HTG | buy | 130.8184 |
-| USD | HTG | reference | 130.951 |
-| USD | HTG | sell | 131.6182 |
+| USD | HTG | buy | 130.7137 |
+| USD | HTG | reference | 130.8882 |
+| USD | HTG | sell | 131.7594 |
 
 </details>
 
